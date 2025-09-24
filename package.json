@@ -1,0 +1,11 @@
+{
+  "name": "investorpulse-root",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix apps/web install",
+    "dev": "concurrently -n api,web -c blue,green \"powershell -ExecutionPolicy Bypass -File apps\\api\\tools\\run_api.ps1 -Port 8001\" \"npm run dev --prefix apps/web\""
+  },
+  "devDependencies": {
+    "concurrently": "9.0.1"
+  }
+}

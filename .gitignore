@@ -1,0 +1,54 @@
+apps/web/node_modules/
+.env
+.env.*
+apps/web/.env.local
+apps/api/.env
+apps/api/.venv_api/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite*
+*.db
+
+# Virtual environments
+apps/api/.venv/
+
+# Next.js
+apps/web/.next/
+
+# Pytest cache
+apps/api/.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+# Node
+node_modules/
+.next/
+out/
+
+# Python
+.venv/
+**/.venv/
+**/__pycache__/
+**/.mypy_cache/
+**/.pytest_cache/
+
+# Env
+.env
+**/.env
+**/.env.local
+**/.env.*
+
+# Python artifacts
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
